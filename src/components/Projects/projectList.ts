@@ -8,6 +8,14 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: 'StringTune',
+    description:
+      'An offline-first PWA instrument tuner for acoustic guitar and ukulele. Features real-time YIN pitch detection, an interactive headstock, and synthesized reference tones.',
+    technologies: ['React', 'TypeScript', 'Vite', 'Web Audio API', 'PWA'],
+    githubUrl: 'https://github.com/qudwl/StringTune',
+    liveUrl: 'https://qudwl.com/StringTune/',
+  },
+  {
     title: 'SoberVault',
     description:
       'Your secure, local-first recovery vault. Track streaks, navigate urges, and secure your personal progress with 100% private, client-side encryption.',
